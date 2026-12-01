@@ -3,7 +3,7 @@ class AgyUsage < Formula
   homepage "https://github.com/qiudai0627/agy-usage"
   url "https://github.com/qiudai0627/agy-usage/releases/download/v1.5.3/agy-usage-release.zip"
   version "1.5.3"
-  sha256 "6ce20336e383bce48bc77a00ecca100ae76a5b759c063ca01227b5eb04cd0061"
+  sha256 "a03e200cb071e624ec33aa71b9b3e3c2792f64a698ad2f8ddbcc6bab820754ba"
   license "MIT"
 
   def install
