@@ -1,9 +1,9 @@
 class AgyUsage < Formula
   desc "Zero-dependency local quota & token usage monitor for Google Antigravity"
   homepage "https://github.com/qiudai0627/agy-usage"
-  url "https://github.com/qiudai0627/agy-usage/releases/download/v1.5.4/agy-usage-release.zip"
-  version "1.5.4"
-  sha256 "a5d03a88bad1c42772a23233ec3cefc6fad9551e391d3afc223d0e46f47e8c3e"
+  url "https://github.com/qiudai0627/agy-usage/releases/download/v1.5.5/agy-usage-release.zip"
+  version "1.5.5"
+  sha256 "2b66a8d48a5538475fefb3f35aa97b0004c0b23c44a50735d257e1ce2cbf4fef"
   license "MIT"
 
   def install
